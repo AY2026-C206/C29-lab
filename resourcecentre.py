@@ -7,6 +7,14 @@ def count_available(items):
     for item in items: 
         if item[2] == "Yes": 
             count = count + 1 
+    return count 
+
+
+def count_available(items): 
+    count = 0 
+    for item in items: 
+        if item[2] == "Yes": 
+            count = count + 1 
     return count
 
 c = [
@@ -139,6 +147,9 @@ def go():
             else:
                 print("Invalid item type.")
 
+        elif x == 5: 
+            print("Cameras available:", count_available(c)) 
+            print("Laptops available:", count_available(l))
         elif x == 5: 
             print("Cameras available:", count_available(c)) 
             print("Laptops available:", count_available(l))
